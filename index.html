@@ -294,6 +294,14 @@ section{position:relative}
 .days{font-weight:900;font-size:clamp(72px,9vw,120px);letter-spacing:-.06em;line-height:.8;color:#12141A}
 .days small{display:block;font-size:.2em;letter-spacing:0;font-weight:700;color:#12141A;margin-top:10px}
 .guarantee h3{color:#12141A}
+.demo-wrap{display:grid;grid-template-columns:1fr minmax(0,340px);gap:clamp(24px,5vw,64px);align-items:center}
+@media (max-width:820px){.demo-wrap{grid-template-columns:1fr}}
+.demo-vid video{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;border-radius:24px;background:#12141A;box-shadow:0 20px 50px rgba(0,0,0,.25);margin:0 auto}
+.demo-note{font-size:13px;opacity:.65;margin-top:10px}
+.gstack{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;max-width:560px}
+.gstack li{display:flex;justify-content:space-between;gap:16px;padding-bottom:6px;border-bottom:1px dashed rgba(18,20,26,.25);font-size:15px}
+.gstack li b{white-space:nowrap}
+.gstack li.gtot{border-bottom:0;font-weight:700}
 .guarantee p{color:rgba(18,20,26,.78);margin-top:10px;font-size:16.5px;max-width:54ch}
 .slots{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .slots .bars{display:flex;gap:6px}
@@ -497,6 +505,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   </div>
 </section>
 
+<section class="sec" id="demo" style="padding-top:0">
+  <div class="wrap demo-wrap">
+    <div class="sec-head">
+      <h2>See it work in 45 seconds.</h2>
+      <p class="lede">The homeowner answers ten quick questions and sees a price range. You see one answer: worth the drive, or price it from your desk. Then they sign the estimate and any extras on their phone.</p>
+      <p class="demo-note">Demo company and homeowners are made up. Prices blurred.</p>
+    </div>
+    <div class="demo-vid">
+      <video src="assets/slabline-demo.mp4" poster="assets/slabline-demo-poster.jpg" controls playsinline preload="none" width="540" height="960"></video>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="offer" style="padding-top:0">
   <div class="wrap">
     <div class="offer">
@@ -523,7 +544,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <div class="days">30<small>days to your first deposit</small></div>
       <div>
         <h3>No Wasted Drives: a 30-day setup for 3 concrete contractors.</h3>
-        <p>Free setup on one 15-minute call, no card, and the first 60 days free. I build your screening link and price book with you and send your first 3 deposit requests with you. <b>Collect your first deposit through Slabline within 30 days, or you never pay and I keep helping you free until you do.</b> After 60 days, pilot contractors lock in $99 a month for life (standard price $149), only if you keep it. Setup calls run until December 19. The next round opens in January.</p>
+        <p>Free setup on one 15-minute call, no card, and the first 60 days free. On that call we connect your Stripe, so deposits paid by card go straight to your bank. <b>Collect your first deposit through Slabline within 30 days, or you never pay and I keep helping you free until you do.</b> After 60 days, pilot contractors lock in $99 a month for life (standard price $149), only if you keep it. Setup calls run until December 19. The next round opens in January.</p>
+        <ul class="gstack">
+          <li><span>Screening link and price book built with you</span><b>$500</b></li>
+          <li><span>Your first 3 deposit requests sent with you</span><b>$150</b></li>
+          <li><span>8 weekly 15-minute check-ins</span><b>$400</b></li>
+          <li><span>26 homeowner text scripts</span><b>$97</b></li>
+          <li><span>Deposit + change-order template pack</span><b>$49</b></li>
+          <li class="gtot"><span>Worth about $1,196. Free in the pilot.</span><b>$0</b></li>
+        </ul>
       </div>
       <div class="slots">
         <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
