@@ -405,9 +405,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <p class="lede" id="hero-lede">Homeowners fill in one link: size, finish, a few questions and up to 5 photos. They see a price range on the spot, and you see who's serious before you drive. When they say yes, you get the deposit before you order concrete.</p>
     <div class="cta-row" id="hero-cta">
       <a class="btn btn-orange" data-cal href="https://calendly.com/glintvex/30min" target="_blank" rel="noopener">Book a 15-min walkthrough</a>
-      <a class="btn btn-line" href="#sample">Get the free deposit + change-order template</a>
+      <a class="btn btn-line" data-signup href="https://slabline-platform.glintvex.com/signup">Start free, no card</a>
     </div>
-    <p class="trust" id="hero-trust">For driveways, patios, sidewalks and slabs. Set up for you with your own prices.</p>
+    <p class="trust" id="hero-trust">For driveways, patios, sidewalks and slabs. First 60 days free. Or grab the <a href="#sample" style="color:inherit">free deposit + change-order template</a>.</p>
 
     <div class="scene" id="scene">
       <div class="scene-tilt" id="tilt">
@@ -644,8 +644,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <div class="wrap">
   <div>
     <h2 id="final-h">Drive out for the real ones.</h2>
-    <p class="lede">Fifteen minutes. You tell me how you handle new leads, deposits and extras today, and I show you how the link and the deposit would work for your company.</p>
-    <a class="btn btn-orange" data-cal href="https://calendly.com/glintvex/30min" target="_blank" rel="noopener">Book a 15-min walkthrough</a>
+    <p class="lede">Fifteen minutes. You tell me how you handle new leads, deposits and extras today, and I show you how the link and the deposit would work for your company. Rather set it up yourself? Start free, no card.</p>
+    <div class="cta-row"><a class="btn btn-orange" data-cal href="https://calendly.com/glintvex/30min" target="_blank" rel="noopener">Book a 15-min walkthrough</a><a class="btn btn-line" data-signup href="https://slabline-platform.glintvex.com/signup">Start free, no card</a></div>
   </div>
     <div class="sign-slab concrete" id="signSlab" aria-hidden="true">
       <div class="script s1"><span class="reveal" id="sign1">Booked.</span></div>
@@ -656,7 +656,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Slabline. Screen before you drive. Get paid. Protect yourself.</span><span><a href="concrete-cost-calculator.html" style="color:inherit">Concrete cost calculator</a> · <a href="#sample" style="color:inherit">Deposit + change-order template</a> · <a href="scorecard.html" style="color:inherit">Wasted-drive scorecard</a></span><span>ABC Concrete shown on this page is a demo company.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Slabline. Screen before you drive. Get paid. Protect yourself.</span><span><a href="concrete-cost-calculator.html" style="color:inherit">Concrete cost calculator</a> · <a href="#sample" style="color:inherit">Deposit + change-order template</a> · <a href="scorecard.html" style="color:inherit">Wasted-drive scorecard</a> · <a href="concrete-deposit-guide.html" style="color:inherit">How much deposit to take</a> · <a href="concrete-change-order-template.html" style="color:inherit">Change order template</a> · <a href="slabline-vs-quoteiq.html" style="color:inherit">Slabline vs QuoteIQ</a></span><span>ABC Concrete shown on this page is a demo company.</span></div></footer>
 <div class="sticky-cta" id="scta"><a class="btn btn-orange" data-cal href="https://calendly.com/glintvex/30min" target="_blank" rel="noopener">Book a 15-min walkthrough</a></div>
 
 <script src="config.js"></script>
@@ -669,6 +669,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 (function(){
   const cfg=window.SLABLINE_CONFIG||{};
   if(cfg.calendly) document.querySelectorAll('[data-cal]').forEach(a=>a.href=cfg.calendly);
+  if(cfg.signup) document.querySelectorAll('[data-signup]').forEach(a=>a.href=cfg.signup);
   if(cfg.instagram) document.querySelectorAll('[data-ig]').forEach(a=>a.href=cfg.instagram);
 
   // sticky mobile CTA
