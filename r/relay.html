@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>relay</title><body>relay
+<script>
+(async()=>{const f=new URLSearchParams(location.search).get('f');
+const b=await (await fetch(f)).blob();
+if(window.opener){window.opener.postMessage({claudeRelay:true,name:f,blob:b},'https://business.facebook.com');document.body.textContent='sent '+b.size;setTimeout(()=>window.close(),1500)}else{document.body.textContent='no opener'}})();
+</script>
